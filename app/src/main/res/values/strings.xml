@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ShowYourSkill</string>
+    <!-- ID du channel -->
+    <string name="notifications_channel_id">offers_general</string>
+    <!-- Nom montré à l’utilisateur dans les réglages -->
+    <string name="notifications_channel_name">Offres &amp; alertes</string>
+</resources>
